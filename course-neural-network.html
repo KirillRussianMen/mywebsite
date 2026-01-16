@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Основы разработки нейронной сети на Python | Погорелов Кирилл</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-page {
+            padding: var(--spacing-xl) 0 var(--spacing-xl) 0;
+            padding-bottom: calc(var(--spacing-xl) + 100px);
+            background-color: var(--bg-primary);
+            min-height: 100vh;
+        }
+        
+        .project-header {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .project-header h1 {
+            font-size: var(--font-size-4xl);
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+            background: linear-gradient(135deg, var(--text-primary) 0%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: var(--spacing-md);
+            padding: 0.75rem 2rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 50px;
+        }
+        
+        .back-link:hover {
+            color: var(--accent-hover);
+            background: rgba(0, 212, 255, 0.2);
+            border-color: rgba(0, 212, 255, 0.5);
+            transform: translateY(-2px);
+        }
+        
+        .project-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+        
+        .project-section {
+            background-color: var(--bg-card);
+            padding: var(--spacing-md);
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .project-section h2 {
+            font-size: var(--font-size-2xl);
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-primary);
+        }
+        
+        .project-section h3 {
+            font-size: var(--font-size-xl);
+            font-weight: 600;
+            margin-top: var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-primary);
+        }
+        
+        .project-section p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .project-section ul {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-left: var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .project-section li {
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .project-section strong {
+            color: var(--text-primary);
+        }
+        
+        .course-badge {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: linear-gradient(135deg, #00d4ff 0%, #00b8e6 100%);
+            color: var(--bg-primary);
+            border-radius: 20px;
+            font-size: var(--font-size-sm);
+            font-weight: 600;
+            margin-bottom: var(--spacing-md);
+        }
+        
+        @media (max-width: 768px) {
+            .project-header h1 {
+                font-size: var(--font-size-3xl);
+            }
+            
+            .project-content {
+                padding: 0 var(--spacing-sm);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="project-page">
+        <div class="container">
+            <div class="project-header">
+                <h1>🐍 Основы разработки нейронной сети на Python</h1>
+                <span class="course-badge">Университет Иннополис</span>
+            </div>
+            
+            <div class="project-content">
+                <div class="project-section">
+                    <h2>О курсе</h2>
+                    <p>
+                        Я прошёл курс от Университета Иннополис «Основы разработки нейронной сети на Python», который дал мне системное понимание того, как работают современные нейросети и как создавать их с нуля.
+                    </p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>Теоретическая база</h2>
+                    <p>
+                        В рамках курса я познакомился с базовыми принципами машинного обучения и искусственных нейронных сетей:
+                    </p>
+                    <ul>
+                        <li>Устройство нейрона и его функции</li>
+                        <li>Функции активации и их применение</li>
+                        <li>Процесс обучения нейронных сетей</li>
+                        <li>Алгоритм обратного распространения ошибки</li>
+                        <li>Математическая основа алгоритмов</li>
+                    </ul>
+                    <p>
+                        Особое внимание уделялось математической основе алгоритмов, что позволило глубже понять логику работы моделей, а не просто использовать готовые библиотеки.
+                    </p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>Практические навыки</h2>
+                    <p>
+                        Практическая часть курса была сосредоточена на реализации нейронных сетей на языке Python. Я научился:
+                    </p>
+                    <ul>
+                        <li>Работать с популярными инструментами и библиотеками для машинного обучения</li>
+                        <li>Создавать простые модели нейронных сетей</li>
+                        <li>Обучать модели на данных</li>
+                        <li>Оценивать качество полученных результатов</li>
+                        <li>Исправлять типичные ошибки</li>
+                        <li>Улучшать точность моделей</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>Результаты и применение</h2>
+                    <p>
+                        Курс помог сформировать прочную базу для дальнейшего изучения более сложных архитектур нейросетей и применения ИИ в реальных проектах.
+                    </p>
+                    <p>
+                        Полученные знания я могу использовать при разработке собственных проектов в области:
+                    </p>
+                    <ul>
+                        <li>Анализа данных</li>
+                        <li>Компьютерного зрения</li>
+                        <li>Интеллектуальных сервисов</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div style="text-align: center; margin-top: var(--spacing-xl);">
+                <a href="index.html#directions" class="back-link">← Назад к направлениям</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
