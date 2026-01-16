@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Экологическая карта СПб | Погорелов Кирилл</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-page {
+            padding: var(--spacing-xl) 0 var(--spacing-xl) 0;
+            padding-bottom: calc(var(--spacing-xl) + 100px);
+            background-color: var(--bg-primary);
+            min-height: 100vh;
+        }
+        
+        .project-header {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .project-header h1 {
+            font-size: var(--font-size-4xl);
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+            background: linear-gradient(135deg, var(--text-primary) 0%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: var(--spacing-md);
+            padding: 0.75rem 2rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 50px;
+        }
+        
+        .back-link:hover {
+            color: var(--accent-hover);
+            background: rgba(0, 212, 255, 0.2);
+            border-color: rgba(0, 212, 255, 0.5);
+            transform: translateY(-2px);
+        }
+        
+        .project-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+        
+        .project-section {
+            background-color: var(--bg-card);
+            padding: var(--spacing-md);
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .project-section h2 {
+            font-size: var(--font-size-2xl);
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-primary);
+        }
+        
+        .project-section h3 {
+            font-size: var(--font-size-xl);
+            font-weight: 600;
+            margin-top: var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-primary);
+        }
+        
+        .project-section p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .project-section ul {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-left: var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .project-section li {
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .project-section strong {
+            color: var(--text-primary);
+        }
+        
+        .project-link {
+            display: inline-block;
+            margin-top: var(--spacing-md);
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: linear-gradient(135deg, #00d4ff 0%, #00b8e6 100%);
+            color: var(--bg-primary);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+        }
+        
+        .project-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+        }
+        
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+        
+        .project-gallery-item {
+            background-color: var(--bg-secondary);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            aspect-ratio: 16/9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .project-gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .project-gallery-placeholder {
+            color: var(--text-muted);
+            text-align: center;
+            padding: var(--spacing-lg);
+            font-size: var(--font-size-sm);
+        }
+        
+        .project-footer {
+            text-align: center;
+            margin-top: var(--spacing-xl);
+            padding-top: var(--spacing-lg);
+            border-top: 1px solid var(--border-color);
+        }
+        
+        .bot-link {
+            display: inline-block;
+            margin: var(--spacing-sm);
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: linear-gradient(135deg, #00d4ff 0%, #00b8e6 100%);
+            color: var(--bg-primary);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+        }
+        
+        .bot-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+        }
+        
+        @media (max-width: 768px) {
+            .project-header h1 {
+                font-size: var(--font-size-3xl);
+            }
+            
+            .project-content {
+                padding: 0 var(--spacing-sm);
+            }
+            
+            .project-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="project-page">
+        <div class="container">
+            <div class="project-header">
+                <h1>Интеллектуальная карта экологического состояния Санкт-Петербурга</h1>
+            </div>
+            
+            <div class="project-content">
+                <div class="project-section">
+                    <h2>Идея проекта</h2>
+                    <p>
+                        Проект представляет собой интерактивную аналитическую платформу, которая отображает качество городской среды Санкт-Петербурга по всем районам на основе реальных полевых измерений.
+                    </p>
+                    <p>
+                        В центре проекта — честные и прозрачные данные, собранные непосредственно в городской среде, а не усреднённая статистика из разрозненных источников.
+                    </p>
+                    <p>
+                        Платформа анализирует три ключевых показателя, напрямую влияющих на здоровье и комфорт жителей города:
+                    </p>
+                    <ul>
+                        <li><strong>🌫 качество воздуха</strong></li>
+                        <li><strong>🔊 уровень шума</strong></li>
+                        <li><strong>🧪 концентрацию CO₂</strong></li>
+                    </ul>
+                    <p>
+                        Результат — понятная визуальная карта города, которая позволяет увидеть экологическую картину Санкт-Петербурга такой, какая она есть на самом деле.
+                    </p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>🧠 Проблема</h2>
+                    <p>Сегодня экологическая информация:</p>
+                    <ul>
+                        <li>разрознена</li>
+                        <li>сложна для интерпретации</li>
+                        <li>часто недоступна в удобной форме</li>
+                    </ul>
+                    <p>Горожане не понимают:</p>
+                    <ul>
+                        <li>какие районы действительно комфортны для жизни</li>
+                        <li>как уровень шума и CO₂ меняется в течение дня</li>
+                        <li>где находятся проблемные зоны</li>
+                    </ul>
+                    <p>Отсутствие прозрачных и наглядных данных затрудняет:</p>
+                    <ul>
+                        <li>осознанный выбор жилья</li>
+                        <li>городское планирование</li>
+                        <li>общественный контроль</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>💡 Решение</h2>
+                    <p>Проект создаёт единую интерактивную карту, которая:</p>
+                    <ul>
+                        <li>✅ показывает экологическое состояние каждого района</li>
+                        <li>✅ объединяет воздух, шум и CO₂ в одном интерфейсе</li>
+                        <li>✅ обновляется на основе собственных измерений</li>
+                        <li>✅ позволяет сравнивать районы между собой</li>
+                        <li>✅ демонстрирует динамику изменений</li>
+                    </ul>
+                    <p>Пользователь получает инструмент анализа города, а не просто набор цифр.</p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>🔬 Источники данных и методология</h2>
+                    <p>В основе проекта лежат собственные полевые измерения.</p>
+                    <p>Сбор данных осуществляется с помощью личных измерительных приборов.</p>
+                    <p>Я самостоятельно прохожу все районы Санкт-Петербурга и выполняю замеры:</p>
+                    <ul>
+                        <li>в нескольких точках каждого района</li>
+                        <li>в разное время суток</li>
+                        <li>в условиях реальной городской активности</li>
+                    </ul>
+                    <p>Каждое измерение фиксируется с:</p>
+                    <ul>
+                        <li>географической точкой</li>
+                        <li>временем</li>
+                        <li>значением показателей</li>
+                    </ul>
+                    <p>Это обеспечивает:</p>
+                    <ul>
+                        <li>достоверность</li>
+                        <li>воспроизводимость</li>
+                        <li>прозрачность методики</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>🧠 Анализ и технологии</h2>
+                    <p>После сбора данные:</p>
+                    <ul>
+                        <li>очищаются</li>
+                        <li>структурируются</li>
+                        <li>анализируются с помощью Python</li>
+                    </ul>
+                    <p>Используются:</p>
+                    <ul>
+                        <li>статистический анализ</li>
+                        <li>агрегация показателей</li>
+                        <li>выявление трендов и аномалий</li>
+                        <li>базовое прогнозирование</li>
+                    </ul>
+                    <p><strong>Технологический стек:</strong></p>
+                    <ul>
+                        <li>Python</li>
+                        <li>анализ данных</li>
+                        <li>интерактивная визуализация</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>🗺 Интерактивная карта</h2>
+                    <p>Карта позволяет:</p>
+                    <ul>
+                        <li>переключать показатели (воздух / шум / CO₂)</li>
+                        <li>видеть состояние каждого района</li>
+                        <li>анализировать изменения во времени</li>
+                        <li>получать детальную информацию при наведении</li>
+                    </ul>
+                    <p>Интерфейс ориентирован на простоту, наглядность и удобство.</p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>🎯 Целевая аудитория</h2>
+                    <ul>
+                        <li>жители Санкт-Петербурга</li>
+                        <li>городские активисты</li>
+                        <li>экологи</li>
+                        <li>аналитики</li>
+                        <li>девелоперы</li>
+                        <li>городские службы</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>🚀 Потенциал развития</h2>
+                    <p>Проект масштабируем:</p>
+                    <ul>
+                        <li>другие города</li>
+                        <li>новые показатели (PM2.5, NO₂ и др.)</li>
+                        <li>мобильное приложение</li>
+                        <li>B2B-решения</li>
+                        <li>сотрудничество с городом</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>🌱 Социальная значимость</h2>
+                    <p>Проект делает экологию:</p>
+                    <ul>
+                        <li>понятной</li>
+                        <li>прозрачной</li>
+                        <li>доступной</li>
+                    </ul>
+                    <p>Он помогает принимать более осознанные решения и стимулирует улучшение городской среды.</p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>✨ Итог</h2>
+                    <p>
+                        Это не просто карта. Это инструмент понимания города, созданный на реальных данных и личном участии.
+                    </p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>📸 Скриншоты проекта</h2>
+                    <div class="project-gallery">
+                        <div class="project-gallery-item">
+                            <img src="img/Снимок экрана 2026-01-02 181933.png" alt="Скриншот экологической карты СПб" class="clickable-image" onclick="openImageModal(this.src)">
+                        </div>
+                        <div class="project-gallery-item">
+                            <img src="img/b4f099cc-3d77-4194-96ec-9d0421aecf03.png" alt="Скриншот экологической карты СПб" class="clickable-image" onclick="openImageModal(this.src)">
+                        </div>
+                        <div class="project-gallery-item">
+                            <img src="img/photo_2026-01-02_18-06-52.jpg" alt="Скриншот экологической карты СПб" class="clickable-image" onclick="openImageModal(this.src)">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="project-footer">
+                <a href="index.html#projects" class="back-link">← Назад на главную</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Модальное окно для изображений -->
+    <div id="imageModal" class="image-modal" onclick="closeImageModal()">
+        <span class="image-modal-close" onclick="closeImageModal()">&times;</span>
+        <div class="image-modal-content" onclick="event.stopPropagation()">
+            <img id="modalImage" src="" alt="Увеличенное изображение">
+        </div>
+    </div>
+    
+    <script>
+        // Функция открытия модального окна с изображением
+        function openImageModal(src) {
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            modal.classList.add('active');
+            modalImg.src = src;
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Функция закрытия модального окна
+        function closeImageModal() {
+            const modal = document.getElementById('imageModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Закрытие по нажатию Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeImageModal();
+            }
+        });
+    </script>
+</body>
+</html>
+

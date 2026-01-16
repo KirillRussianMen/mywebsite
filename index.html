@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Погорелов Кирилл | Персональный сайт</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="main-page">
+    <!-- Hero-блок -->
+    <section class="hero">
+        <!-- Гирлянды -->
+        <div class="garland garland-top">
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+        </div>
+        <div class="garland garland-left">
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+        </div>
+        <div class="garland garland-right">
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+            <span class="light"></span>
+        </div>
+        <div class="container">
+            <h1 class="hero-name">Погорелов Кирилл</h1>
+            <p class="hero-tagline">Технологии, инвестиции и постоянное развитие</p>
+            <a href="#contact" class="btn-primary">Связаться</a>
+        </div>
+        <a href="#about" class="scroll-down-arrow" title="Прокрутить вниз">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 10l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </section>
+
+    <!-- Обо мне -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Мне 16 лет, и я активно развиваюсь в нескольких направлениях одновременно. Программирование на Python и работа с нейросетями — это моя страсть к технологиям будущего. Параллельно я изучаю фондовые рынки и инвестирую в акции США, России и Китая, формируя долгосрочный портфель.</p>
+                    <p>Интересуюсь недвижимостью в Санкт-Петербурге и Таиланде, анализирую рынки и возможности. В бизнесе и стартапах вижу потенциал для создания ценности и решения реальных проблем.</p>
+                    <p>Спорт — неотъемлемая часть моей жизни. Плавание, футбол, баскетбол и волейбол помогают поддерживать баланс между работой и отдыхом, развивать дисциплину и выносливость.</p>
+                </div>
+                <!-- Фотография -->
+                <div class="about-photo">
+                    <img src="img/WIN_20240514_23_56_20_Pro.jpg" alt="Погорелов Кирилл" class="photo clickable-image" onclick="openImageModal(this.src)">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Мои направления -->
+    <section class="directions" id="directions">
+        <div class="container">
+            <h2 class="section-title">Мои направления</h2>
+            <div class="directions-grid">
+                <a href="course-neural-network.html" class="direction-card direction-card-link">
+                    <div class="direction-icon">🐍</div>
+                    <h3 class="direction-title">Python / Нейросети</h3>
+                    <p class="direction-description">Разработка на Python, работа с машинным обучением и нейронными сетями. Создание интеллектуальных решений для бизнеса.</p>
+                </a>
+                <div class="direction-card">
+                    <div class="direction-icon">📈</div>
+                    <h3 class="direction-title">Инвестиции</h3>
+                    <p class="direction-description">Активное инвестирование в фондовые рынки США, России и Китая. Анализ компаний и формирование диверсифицированного портфеля.</p>
+                </div>
+                <div class="direction-card">
+                    <div class="direction-icon">🏠</div>
+                    <h3 class="direction-title">Недвижимость</h3>
+                    <p class="direction-description">Изучение рынков недвижимости в Санкт-Петербурге и Таиланде. Поиск перспективных объектов для инвестиций.</p>
+                </div>
+                <div class="direction-card">
+                    <div class="direction-icon">🚀</div>
+                    <h3 class="direction-title">Бизнес и стартапы</h3>
+                    <p class="direction-description">Разработка бизнес-идей, анализ стартапов и создание продуктов, которые решают реальные проблемы.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Проекты -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title">Проекты</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3 class="project-title">🤖 GPT-Everest</h3>
+                    <a href="gpt-everest.html" class="project-link" target="_blank">Подробнее о проекте →</a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title">🚀 Голос Эвереста</h3>
+                    <a href="golos-everesta.html" class="project-link" target="_blank">Подробнее о канале →</a>
+                </div>
+                <div class="project-card">
+                    <h3 class="project-title"><span class="emoji">🌍</span> Экологическая карта СПб</h3>
+                    <a href="eco-map.html" class="project-link" target="_blank">Подробнее о проекте →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Социальные сети -->
+    <section class="social" id="contact">
+        <div class="container">
+            <h2 class="section-title">Связаться со мной</h2>
+            <div class="social-content">
+                <p class="social-intro">Вы можете найти меня в социальных сетях или написать напрямую:</p>
+                <div class="social-links">
+                    <!-- Социальные сети -->
+                    <a href="https://t.me/Criptomatcho" class="social-link telegram" target="_blank" title="Telegram">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.16l-1.67 7.89c-.125.537-.453.668-.92.415l-2.54-1.87-1.228 1.18c-.14.14-.258.258-.53.258l.184-2.6 4.7-4.25c.205-.18-.045-.28-.318-.1l-5.81 3.66-2.51-.78c-.545-.17-.56-.545.11-.81l9.78-3.77c.455-.17.855.1.71.66z" fill="currentColor"/>
+                        </svg>
+                        <span>Telegram</span>
+                    </a>
+                    <a href="https://t.me/gpt_everest_news_812" class="social-link telegram-channel" target="_blank" title="Telegram-канал про нейросети">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.16l-1.67 7.89c-.125.537-.453.668-.92.415l-2.54-1.87-1.228 1.18c-.14.14-.258.258-.53.258l.184-2.6 4.7-4.25c.205-.18-.045-.28-.318-.1l-5.81 3.66-2.51-.78c-.545-.17-.56-.545.11-.81l9.78-3.77c.455-.17.855.1.71.66z" fill="currentColor"/>
+                        </svg>
+                        <span>Канал про нейросети</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">Погорелов Кирилл © <span id="year">2024</span></p>
+        </div>
+        <a href="#" class="scroll-up-arrow" title="Прокрутить вверх">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M7 14l5-5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </a>
+    </footer>
+
+    <!-- Новогодний снег -->
+    <div id="snow-container"></div>
+
+    <script>
+        // Автоматическое обновление года в футере
+        document.getElementById('year').textContent = new Date().getFullYear();
+        
+        // Установка задержек анимации для гирлянд
+        document.querySelectorAll('.garland .light').forEach((light, index) => {
+            light.style.setProperty('--i', index);
+        });
+        
+        // Создание новогоднего снега
+        function createSnowflake() {
+            const snowflake = document.createElement('div');
+            snowflake.className = 'snowflake';
+            snowflake.innerHTML = '❄';
+            snowflake.style.left = Math.random() * 100 + '%';
+            snowflake.style.animationDuration = (Math.random() * 3 + 2) + 's';
+            snowflake.style.opacity = Math.random();
+            snowflake.style.fontSize = (Math.random() * 10 + 10) + 'px';
+            snowflake.style.setProperty('--drift', (Math.random() * 100 - 50) + 'px');
+            
+            document.getElementById('snow-container').appendChild(snowflake);
+            
+            setTimeout(() => {
+                snowflake.remove();
+            }, 5000);
+        }
+        
+        // Создаем снежинки каждые 300мс
+        setInterval(createSnowflake, 300);
+        
+        // Создаем начальные снежинки
+        for (let i = 0; i < 20; i++) {
+            setTimeout(() => createSnowflake(), i * 150);
+        }
+        
+        // Функция открытия модального окна с изображением
+        function openImageModal(src) {
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            modal.classList.add('active');
+            modalImg.src = src;
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Функция закрытия модального окна
+        function closeImageModal() {
+            const modal = document.getElementById('imageModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Закрытие по нажатию Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeImageModal();
+            }
+        });
+    </script>
+    
+    <!-- Модальное окно для изображений -->
+    <div id="imageModal" class="image-modal" onclick="closeImageModal()">
+        <span class="image-modal-close" onclick="closeImageModal()">&times;</span>
+        <div class="image-modal-content" onclick="event.stopPropagation()">
+            <img id="modalImage" src="" alt="Увеличенное изображение">
+        </div>
+    </div>
+</body>
+</html>
+

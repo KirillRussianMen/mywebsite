@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPT-Everest | Погорелов Кирилл</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .project-page {
+            padding: var(--spacing-xl) 0 var(--spacing-xl) 0;
+            padding-bottom: calc(var(--spacing-xl) + 100px);
+            background-color: var(--bg-primary);
+            min-height: 100vh;
+        }
+        
+        .project-header {
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+        }
+        
+        .project-header h1 {
+            font-size: var(--font-size-4xl);
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+            background: linear-gradient(135deg, var(--text-primary) 0%, #00d4ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        
+        .back-link {
+            display: inline-block;
+            margin-bottom: var(--spacing-md);
+            padding: 0.75rem 2rem;
+            color: var(--accent-color);
+            text-decoration: none;
+            font-weight: 500;
+            transition: var(--transition);
+            background: rgba(0, 212, 255, 0.1);
+            border: 1px solid rgba(0, 212, 255, 0.3);
+            border-radius: 50px;
+        }
+        
+        .back-link:hover {
+            color: var(--accent-hover);
+            background: rgba(0, 212, 255, 0.2);
+            border-color: rgba(0, 212, 255, 0.5);
+            transform: translateY(-2px);
+        }
+        
+        .project-content {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+        
+        .project-section {
+            background-color: var(--bg-card);
+            padding: var(--spacing-md);
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            margin-bottom: var(--spacing-md);
+        }
+        
+        .project-section h2 {
+            font-size: var(--font-size-2xl);
+            font-weight: 600;
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-primary);
+        }
+        
+        .project-section h3 {
+            font-size: var(--font-size-xl);
+            font-weight: 600;
+            margin-top: var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+            color: var(--text-primary);
+        }
+        
+        .project-section p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .project-section ul {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            margin-left: var(--spacing-md);
+            margin-bottom: var(--spacing-sm);
+        }
+        
+        .project-section li {
+            margin-bottom: var(--spacing-xs);
+        }
+        
+        .project-section strong {
+            color: var(--text-primary);
+        }
+        
+        .project-link {
+            display: inline-block;
+            margin-top: var(--spacing-md);
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: linear-gradient(135deg, #00d4ff 0%, #00b8e6 100%);
+            color: var(--bg-primary);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+        }
+        
+        .project-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+        }
+        
+        .project-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: var(--spacing-md);
+            margin-top: var(--spacing-md);
+        }
+        
+        .project-gallery-item {
+            background-color: var(--bg-secondary);
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            aspect-ratio: 16/9;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        
+        .project-gallery-item img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .project-gallery-placeholder {
+            color: var(--text-muted);
+            text-align: center;
+            padding: var(--spacing-lg);
+            font-size: var(--font-size-sm);
+        }
+        
+        .project-footer {
+            text-align: center;
+            margin-top: var(--spacing-xl);
+            padding-top: var(--spacing-lg);
+            border-top: 1px solid var(--border-color);
+        }
+        
+        .bot-link {
+            display: inline-block;
+            margin: var(--spacing-sm);
+            padding: var(--spacing-sm) var(--spacing-md);
+            background: linear-gradient(135deg, #00d4ff 0%, #00b8e6 100%);
+            color: var(--bg-primary);
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 50px;
+            transition: var(--transition);
+        }
+        
+        .bot-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 212, 255, 0.4);
+        }
+        
+        @media (max-width: 768px) {
+            .project-header h1 {
+                font-size: var(--font-size-3xl);
+            }
+            
+            .project-content {
+                padding: 0 var(--spacing-sm);
+            }
+            
+            .project-gallery {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="project-page">
+        <div class="container">
+            <div class="project-header">
+                <h1>GPT-Everest</h1>
+                <p style="color: var(--text-secondary); font-size: var(--font-size-lg);">Telegram-бот нового поколения с искусственным интеллектом</p>
+            </div>
+            
+            <div class="project-content">
+                <div class="project-section">
+                    <h2>О проекте</h2>
+                    <p>
+                        Я разрабатываю Telegram-бота, который объединяет сразу несколько передовых AI-технологий в одном интерфейсе. Это не просто чат — это универсальный AI-ассистент, доступный каждому прямо в Telegram.
+                    </p>
+                    <p>
+                        Все модели работают в едином, понятном интерфейсе, без необходимости регистрироваться на сторонних сайтах или разбираться в сложных настройках.
+                    </p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>Внутри бота пользователю доступны:</h2>
+                    <ul>
+                        <li><strong>ChatGPT</strong> — для общения, обучения, идей, кода и повседневных задач</li>
+                        <li><strong>DeepSeek</strong> — для точных, логичных и аналитических ответов</li>
+                        <li><strong>DALL·E</strong> — для генерации изображений по текстовому описанию</li>
+                        <li><strong>TCNM</strong> (или другая модель, если нужно уточнение) — как дополнительный AI-инструмент</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>💡 Чем бот отличается от других</h2>
+                    
+                    <h3>🔹 Мульти-модельность</h3>
+                    <p>Пользователь сам выбирает, какой ИИ лучше подходит под конкретную задачу: текст, код, анализ или визуал.</p>
+                    
+                    <h3>🔹 Удобство</h3>
+                    <p>Всё работает прямо в Telegram — привычно, быстро и без лишних шагов.</p>
+                    
+                    <h3>🔹 Гибкая монетизация</h3>
+                    <p>В боте реализована продуманная система монетизации:</p>
+                    <ul>
+                        <li>подписки</li>
+                        <li>лимиты запросов</li>
+                        <li>платный доступ к продвинутым моделям и функциям</li>
+                    </ul>
+                    <p>Это делает продукт устойчивым и масштабируемым.</p>
+                    
+                    <h3>🔹 Практическая ценность</h3>
+                    <p>Бот полезен:</p>
+                    <ul>
+                        <li>школьникам и студентам</li>
+                        <li>программистам</li>
+                        <li>предпринимателям</li>
+                        <li>дизайнерам</li>
+                        <li>обычным пользователям, которым нужен умный помощник</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>📈 Потенциал и развитие</h2>
+                    <p>Проект изначально закладывался как платформа, а не разовый бот.</p>
+                    <p>В будущем он легко масштабируется:</p>
+                    <ul>
+                        <li>добавление новых моделей</li>
+                        <li>бизнес-функций</li>
+                        <li>персональных ассистентов</li>
+                        <li>B2B-решений</li>
+                    </ul>
+                </div>
+                
+                <div class="project-section">
+                    <h2>🧠 Итог</h2>
+                    <p>
+                        Этот Telegram-бот — не просто AI-чат, а единая точка доступа к искусственному интеллекту, где технологии работают на пользователя и создают реальную ценность.
+                    </p>
+                </div>
+                
+                <div class="project-section">
+                    <h2>📸 Скриншоты работы бота</h2>
+                    <div class="project-gallery">
+                        <div class="project-gallery-item">
+                            <img src="img/Снимок экрана 2026-01-02 181007.png" 
+                                 alt="Скриншот GPT-Everest" 
+                                 class="photo clickable-image"
+                                 style="width: 100%; height: 100%; object-fit: cover;"
+                                 onclick="openImageModal(this.src)">
+                        </div>
+                        
+                        <div class="project-gallery-item">
+                            <img src="img/Снимок экрана 2026-01-02 180958.png" 
+                                 alt="Скриншот GPT-Everest" 
+                                 class="photo clickable-image"
+                                 style="width: 100%; height: 100%; object-fit: cover;"
+                                 onclick="openImageModal(this.src)">
+                        </div>
+                        
+                        <div class="project-gallery-item">
+                            <img src="img/Снимок экрана 2026-01-02 181032.png" 
+                                 alt="Скриншот GPT-Everest" 
+                                 class="photo clickable-image"
+                                 style="width: 100%; height: 100%; object-fit: cover;"
+                                 onclick="openImageModal(this.src)">
+                        </div>
+                    </div>
+                </div>
+                
+            <div class="project-footer">
+                <div style="margin-bottom: var(--spacing-md);">
+                    <a href="https://t.me/GPT_Everest1Bot" class="bot-link" target="_blank">🤖 Открыть бота в Telegram</a>
+                    <a href="https://t.me/gpt_everest_news_812" class="bot-link" target="_blank">📢 Telegram-канал</a>
+                </div>
+                <a href="index.html#projects" class="back-link">← Назад на главную</a>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Модальное окно для изображений -->
+    <div id="imageModal" class="image-modal" onclick="closeImageModal()">
+        <span class="image-modal-close" onclick="closeImageModal()">&times;</span>
+        <div class="image-modal-content" onclick="event.stopPropagation()">
+            <img id="modalImage" src="" alt="Увеличенное изображение">
+        </div>
+    </div>
+    
+    <script>
+        // Функция открытия модального окна с изображением
+        function openImageModal(src) {
+            const modal = document.getElementById('imageModal');
+            const modalImg = document.getElementById('modalImage');
+            modal.classList.add('active');
+            modalImg.src = src;
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Функция закрытия модального окна
+        function closeImageModal() {
+            const modal = document.getElementById('imageModal');
+            modal.classList.remove('active');
+            document.body.style.overflow = 'auto';
+        }
+
+        // Закрытие по нажатию Escape
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeImageModal();
+            }
+        });
+    </script>
+</body>
+</html>
+
